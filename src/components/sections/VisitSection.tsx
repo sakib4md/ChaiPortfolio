@@ -17,7 +17,7 @@ function VisitSection() {
         <div className="visit-card-top"><span className="visit-dot" /> A LITTLE NOTE FROM US</div>
         <div className="visit-card-quote">“थोड़ी-सी चाय,<br />ढेर सारी बातें।”</div>
         <p>A little chai.<br />A whole lot to talk about.</p>
-        <div className="visit-card-bottom"><Icon name="cup" /><span>With love, Afridi &amp; Tariqie</span></div>
+        <div className="visit-card-bottom"><Icon name="cup" /><span>With love, Afridi &amp; Tarique</span></div>
       </div>
     </section>
   )

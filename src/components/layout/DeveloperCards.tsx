@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import afridiPortrait from '../../assets/afridi-cofounder-portrait.jpeg'
-import tariqiePortrait from '../../assets/tarique_CO-founder.jpeg'
+import tariquePortrait from '../../assets/tarique_CO-founder.jpeg'
 
 const founders = [
   {
@@ -11,11 +11,11 @@ const founders = [
     story: 'Shahid’s founder story is about pairing thoughtful ideas with the warmth of a good cup. As co-founder and CTO, he helps shape Jafrani’s digital experience and its next steps.',
   },
   {
-    name: 'Tariqie Aziz',
+    name: 'Tarique Aziz',
     role: 'Co-founder',
-    image: tariqiePortrait,
+    image: tariquePortrait,
     isPlaceholder: false,
-    story: 'Tariqie’s story at Jafrani is rooted in the joy of sharing chai. As co-founder, he helps shape a welcoming place for familiar flavours and unhurried conversations.',
+    story: 'Tarique’s story at Jafrani is rooted in the joy of sharing chai. As co-founder, he helps shape a welcoming place for familiar flavours and unhurried conversations.',
   },
 ]
 
