@@ -1,12 +1,13 @@
 import { useState } from 'react'
+import afridiPortrait from '../../assets/afridi-cofounder-portrait.jpeg'
 import tariqiePortrait from '../../assets/tarique_CO-founder.jpeg'
 
 const founders = [
   {
     name: 'Shahid Afridi',
     role: 'Co-founder & CTO',
-    image: '/images/shahid-afridi-placeholder.svg',
-    isPlaceholder: true,
+    image: afridiPortrait,
+    isPlaceholder: false,
     story: 'Shahid’s founder story is about pairing thoughtful ideas with the warmth of a good cup. As co-founder and CTO, he helps shape Jafrani’s digital experience and its next steps.',
   },
   {
