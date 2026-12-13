@@ -5,6 +5,7 @@ import SiteHeader from './components/layout/SiteHeader'
 import BrewingSection from './components/sections/BrewingSection'
 import HeroSection from './components/sections/HeroSection'
 import QuoteStrip from './components/sections/QuoteStrip'
+import QrCodeSection from './components/sections/QrCodeSection'
 import StorySection from './components/sections/StorySection'
 import TestimonialSection from './components/sections/TestimonialSection'
 import TeaMenuSection from './components/sections/TeaMenuSection'
@@ -27,6 +28,7 @@ function App() {
         <TestimonialSection />
         <VisitSection />
         <DeveloperCards />
+        <QrCodeSection />
       </main>
       <SiteFooter />
     </>

@@ -5,13 +5,13 @@ function VisitSection() {
     <section className="visit-section section-pad" id="visit">
       <div className="visit-copy">
         <span className="eyebrow"><span className="eyebrow-line" /> The kettle's on</span>
-        <h2>Find us. Find<br /><em>your moment.</em></h2>
-        <p>Right here in Rourkela, with a warm cup and a seat waiting. Stop by for five minutes—or stay for the whole conversation.</p>
+        <h2>Your next cup.<br /><em>Made with care.</em></h2>
+        <p>From a bright cup of lemon tea to a slow-brewed saffron chai, there’s a little something for every mood.</p>
         <div className="visit-details">
-          <div className="visit-detail"><Icon name="pin" /><span><strong>Rourkela 769003</strong><small>Sundargarh district, Odisha, India</small></span></div>
-          <div className="visit-detail"><Icon name="clock" /><span><strong>Here when chai calls</strong><small>Drop by and say hello—we’d love to meet you.</small></span></div>
+          <div className="visit-detail"><Icon name="leaf" /><span><strong>Brewed fresh to order</strong><small>Good tea, real spices and no hurry.</small></span></div>
+          <div className="visit-detail"><Icon name="cup" /><span><strong>Your cup, your way</strong><small>Choose a favourite or discover something new.</small></span></div>
         </div>
-        <a className="button button-dark" href="https://maps.google.com/?q=Rourkela%2C+Odisha%2C+India" target="_blank" rel="noreferrer">Explore Rourkela on the map <Icon name="arrow" /></a>
+        <a className="button button-dark" href="#menu">Explore our chai menu <Icon name="arrow" /></a>
       </div>
       <div className="visit-card">
         <div className="visit-card-top"><span className="visit-dot" /> A LITTLE NOTE FROM US</div>

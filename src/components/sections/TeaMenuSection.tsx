@@ -9,7 +9,7 @@ function TeaMenuSection() {
           <span className="eyebrow"><span className="eyebrow-line" /> Made slowly. Sipped happily.</span>
           <h2>Meet your <em>new</em><br />usual.</h2>
         </div>
-        <p>Five little reasons to take a breath. Every cup is brewed fresh, with good tea, real spices and absolutely no hurry.</p>
+        <p>Seven little reasons to take a breath. Every cup is brewed fresh, with good tea, real spices and absolutely no hurry.</p>
       </div>
       <div className="tea-grid">
         {teas.map((tea) => (

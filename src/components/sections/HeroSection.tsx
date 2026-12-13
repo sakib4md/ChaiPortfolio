@@ -4,7 +4,7 @@ function HeroSection() {
   return (
     <section className="hero" id="home">
       <div className="hero-copy">
-        <span className="eyebrow"><span className="eyebrow-line" /> A neighbourhood chai house · Rourkela</span>
+        <span className="eyebrow"><span className="eyebrow-line" /> A neighbourhood chai house</span>
         <h1>Some days<br />need <em>a little</em><br />more chai.</h1>
         <p>Slow-brewed, generously poured, and always made with heart. Your favourite little pause in the middle of a busy day.</p>
         <div className="hero-actions">

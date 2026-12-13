@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e3c9"/>
+      <stop offset="1" stop-color="#d5aa80"/>
+    </linearGradient>
+    <clipPath id="portrait">
+      <circle cx="160" cy="160" r="152"/>
+    </clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="158" fill="#b8784e"/>
+  <g clip-path="url(#portrait)">
+    <rect width="320" height="320" fill="url(#background)"/>
+    <circle cx="268" cy="54" r="38" fill="#fff5e8" opacity=".42"/>
+    <path d="M44 331c9-73 47-111 116-111s107 38 116 111" fill="#674633"/>
+    <path d="M125 204h70v48h-70z" fill="#b87953"/>
+    <ellipse cx="160" cy="145" rx="59" ry="73" fill="#c98f67"/>
+    <path d="M100 139c-4-48 18-82 60-82s64 34 60 82c-13-15-20-32-22-49-25 24-56 34-97 35z" fill="#3c2c24"/>
+    <path d="M135 151c5-4 12-4 17 0m18 0c5-4 12-4 17 0" fill="none" stroke="#573a2b" stroke-linecap="round" stroke-width="4"/>
+    <path d="M148 183c8 6 16 6 24 0" fill="none" stroke="#7b4636" stroke-linecap="round" stroke-width="4"/>
+    <path d="M132 232l28 28 28-28 25 99h-106z" fill="#9d6346"/>
+  </g>
+</svg>

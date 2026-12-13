@@ -3,7 +3,7 @@
 :root {
   font-family: 'DM Sans', sans-serif;
   color: #30261f;
-  background: #fbf8f2;
+  background: #f0e7da;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -11,12 +11,12 @@
   font-optical-sizing: auto;
   font-weight: 400;
 
-  --paper: #fbf8f2;
-  --paper-deep: #f3eee4;
+  --paper: #f0e7da;
+  --paper-deep: #e5d7c5;
   --ink: #30261f;
-  --muted: #82776b;
-  --orange: #bc7042;
-  --dark: #383026;
+  --muted: #75695e;
+  --orange: #b56a3e;
+  --dark: #30251d;
   --serif: 'Playfair Display', Georgia, serif;
 }
 
@@ -33,6 +33,7 @@ html {
 body {
   min-width: 360px;
   margin: 0;
+  background: var(--paper);
 }
 
 body,
