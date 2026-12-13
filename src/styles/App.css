@@ -1056,11 +1056,6 @@ main {
   transition: box-shadow 220ms ease, transform 220ms ease;
 }
 
-.developer-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 22px 42px rgb(61 45 29 / 20%);
-}
-
 .developer-card-inner {
   position: relative;
   display: block;
@@ -1070,10 +1065,24 @@ main {
   transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.developer-card:hover .developer-card-inner,
-.developer-card:focus-visible .developer-card-inner,
 .developer-card.is-flipped .developer-card-inner {
   transform: rotateY(180deg);
+}
+
+.developer-card:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .developer-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 22px 42px rgb(61 45 29 / 20%);
+  }
+
+  .developer-card:hover .developer-card-inner {
+    transform: rotateY(180deg);
+  }
 }
 
 .developer-card-face {
